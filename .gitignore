@@ -1,0 +1,56 @@
+# Data and Models
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Data files
+data/
+*.parquet
+*.csv
+*.h5
+*.pkl
+*.joblib
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Models
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Reports
+data/reports/
+data/trades/
